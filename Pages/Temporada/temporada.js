@@ -84,7 +84,7 @@ $(document).ready(function ()
         $(".row-episodios").append(" <div class= 'episodio'> " +
           "<div class= 'episodio-miniatura'>" +
           "<img src = ' " + getImageUrl(chapter, season) + "'  width='100%' height=auto; />" +
-          "<a href=" + "'https://mirmolandia.blogspot.com/p/episodio.html?e=" + chapter.id + "' target='_blank'><img class = 'boton-play' src='https://firebasestorage.googleapis.com/v0/b/mirmolandia.appspot.com/o/Recursos%2Fboton-play.svg?alt=media' '></a>" +
+          "<a href=" + "'https://mirmolandia.blogspot.com/p/episodio.html?e=" + chapter.id + "' target='_blank'><img class = 'boton-play' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9LeF1OmdZjZbsAsTzZW9LtST5YDfGjBcusevgMExXnt24svGAgrOcG0bPyN1_aeu6CMOc0e0A79hCtVvX9hwYZd_6iKInrEyWalGZaNmpcn7mWWBvmmCz4qCZVlyV66VlEJgY48pbFPNnS9SUu4LngFuAqkpjFNLTAhIFO2r7FZWIxzi67u7tUNNPVvr_/s1600/boton-play.png' '></a>" +
           "</div>" +
           "<div class = 'episodio-detalles'>" +
           "<div class= 'titulo'> " + "<img src='" + urlImgMurumo + "'/>" + chapter.title + "<img src='" + urlImgMirumo + "'/>" + "</div>" +
