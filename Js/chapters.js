@@ -1214,7 +1214,7 @@ const seasonsChapters =  new Map([
 
 function getImageUrl(chapter, season)
 {
-    let basePath = 	"https://gitlab.com/a94jfmcl3V3js4na5lvslfuj38I/mv4/-/raw/master/Anime/";
+    let basePath = 	"https://cdn.jsdelivr.net/gh/kurumi-tendo/mi-blog-assets@main/Episodios/Thumbnails/";
     let URLSeason = "0" + season + "/";
     let URLChapter = getChapterFormat(chapter.id) + ".png" ;
 
