@@ -1218,7 +1218,7 @@ function getImageUrl(chapter, season)
     let URLSeason = "0" + season + "/";
     let URLChapter = getChapterFormat(chapter.id) + ".png" ;
 
-    return basePath + URLSeason + URLChapter;
+    return basePath + URLChapter;
 }
 
 function getChapterFormat(chapterId) 
